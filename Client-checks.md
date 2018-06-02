@@ -1,5 +1,3 @@
-# CheatBreaker Client Checks
-
 ## Running CheatBreaker Client
 
 The CheatBreaker API allows you to check if a player is running on a CheatBreaker Client. To check if a player is using the CheatBreaker Client, use:
