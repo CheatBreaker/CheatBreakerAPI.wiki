@@ -8,6 +8,7 @@ With the CheatBreaker API, you can display Notifications, Waypoints, Cooldown Ti
 * [Notifications](#notifications)
 * [Waypoints](#waypoints)
 * [Cooldowns](#cooldowns)
+* [Titles and Subtitles](#titles-and-subtitles)
 
 ***
 
