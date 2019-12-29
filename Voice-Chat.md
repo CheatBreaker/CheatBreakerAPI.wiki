@@ -2,7 +2,7 @@ The CheatBreaker API allows you to enable voice chat for your server. Voice Data
 
 ### Enabling Voice
 
-To enable voice, use:
+#### To enable voice, use:
 
 `CheatBreakerAPI.getInstance().voiceEnabled(true)`
 
@@ -11,7 +11,7 @@ To enable voice, use:
 ### Creating Voice Channels
 > **Note:** Players will only hear people who are in the same channel as they are.
 
-Creating voice channels can be done by using:
+#### To create voice channels, use:
 
 `CheatBreakerAPI.getInstance().createVoiceChannels(VoiceChannel channel...)`
 
