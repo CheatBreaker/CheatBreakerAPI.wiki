@@ -2,33 +2,58 @@ The CheatBreaker API allows you to enable voice chat for your server. Voice Data
 
 ### Enabling Voice
 
-To enable voice use `CheatBreakerAPI.getInstance().voiceEnabled(true)`
+To enable voice, use:
+
+`CheatBreakerAPI.getInstance().voiceEnabled(true)`
+
+---
 
 ### Creating Voice Channels
+> **Note:** Players will only hear people who are in the same channel as they are.
 
-Players will only hear people who are in the same channel as they are. Creating voice channels can be done by using `CheatBreakerAPI.getInstance().createVoiceChannels(VoiceChannel channel...)`
+Creating voice channels can be done by using:
+
+`CheatBreakerAPI.getInstance().createVoiceChannels(VoiceChannel channel...)`
+
+---
 
 ### Adding a player to a channel
+> **Note:** Players are not automatically marked as listening to the first channel they are added to.
+
 
 A player must be in a channel and marked as listening to receive voice data. Players can switch freely between the channels they are added to.
 
-To add a player to a channel use `channel.addPlayer(Player player)`
+#### To add a player to a channel, use:
 
-To mark a player as listening use `CheatBreakerAPI.getInstance().setActiveChannel(Player player, VoiceChannel channel)`
+`channel.addPlayer(Player player)`
+
+#### To mark them as listening, set their active channel by calling:
+
+`CheatBreakerAPI.getInstance().setActiveChannel(Player player, VoiceChannel channel)`
+
+---
 
 ### Removing a player from a channel
 
-To remove a player from a channel use `channel.removePlayer(Player player)`
+#### To remove a player from a channel, use:
+
+`channel.removePlayer(Player player)`
+
+---
 
 ## Voice Channel Checks
 
 ### Channel contains player
 
-To see if a voice channel contains a player use `channel.hasPlayer(Player player)`
+#### To see if a voice channel contains a player, use:
+
+`channel.hasPlayer(Player player)`
 
 ### Player is listening
 
-To see if a channel is the players currently active channel use `channel.isListening(Player player)`
+#### To see if a channel is the player's active channel, use:
+
+`channel.isListening(Player player)`
 
 ## Example
 
